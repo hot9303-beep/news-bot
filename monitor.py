@@ -31,8 +31,8 @@ MAX_SEND = 30        # 한 번 실행에 최대 전송 건수
 MAX_IDS = 3000
 MAX_TITLES = 600
 
-TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
-CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
+TOKEN = os.environ["TELEGRAM_BOT_TOKEN"].strip()
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"].strip()
 STATE_FILE = "seen.json"
 
 
