@@ -3,9 +3,11 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 
 # ===== 키워드 (여기만 수정하세요) =====
 KEYWORDS = [
@@ -26,14 +28,22 @@ KEYWORDS = [
 EXCLUDE = []  # 제목에 이 단어가 들어 있으면 제외 (예: ["부고"])
 
 WINDOW = "6h"        # 최근 몇 시간 기사까지 볼지
-SIMILARITY = 0.75    # 제목 유사도 (높을수록 엄격, 이 이상이면 같은 기사로 간주)
+SIMILARITY = 0.75    # 제목 유사도 (높을수록 엄격)
 MAX_SEND = 30        # 한 번 실행에 최대 전송 건수
 MAX_IDS = 3000
 MAX_TITLES = 600
+HTTP_TIMEOUT = 15    # 초
+TIME_BUDGET = 200    # 한 번 실행의 최대 시간(초)
+MAX_FAILS = 3        # 전송이 연속 이만큼 실패하면 중단
 
+START = time.time()
 TOKEN = "".join(os.environ["TELEGRAM_BOT_TOKEN"].split())
 CHAT_ID = "".join(os.environ["TELEGRAM_CHAT_ID"].split())
 STATE_FILE = "seen.json"
+
+
+def log(*a):
+    print(f"[{time.time() - START:5.1f}s]", *a, flush=True)
 
 
 def load_state():
@@ -42,7 +52,7 @@ def load_state():
             data = json.load(f)
         if isinstance(data, dict):
             return data
-        return {"ids": data, "titles": []}  # 예전 형식 호환
+        return {"ids": data, "titles": []}
     except FileNotFoundError:
         return None  # 첫 실행
 
@@ -62,16 +72,27 @@ def fetch(keyword):
     q = urllib.parse.quote(f'"{keyword}" when:{WINDOW}')
     url = f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as r:
         root = ET.fromstring(r.read())
+    out = []
     for item in root.iter("item"):
         title, src = split_title(item.findtext("title", ""))
-        yield {
-            "id": item.findtext("guid") or item.findtext("link"),
-            "title": title,
-            "source": item.findtext("source") or src,
-            "link": item.findtext("link", ""),
-        }
+        out.append(
+            {
+                "id": item.findtext("guid") or item.findtext("link"),
+                "title": title,
+                "source": item.findtext("source") or src,
+                "link": item.findtext("link", ""),
+            }
+        )
+    return out
+
+
+def safe_fetch(kw):
+    try:
+        return kw, fetch(kw), None
+    except Exception as e:
+        return kw, [], e
 
 
 def is_duplicate(n, known):
@@ -88,12 +109,19 @@ def is_duplicate(n, known):
 
 def send(text):
     data = urllib.parse.urlencode({"chat_id": CHAT_ID, "text": text}).encode()
-    urllib.request.urlopen(
-        f"https://api.telegram.org/bot{TOKEN}/sendMessage", data, timeout=30
-    )
+    try:
+        urllib.request.urlopen(
+            f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+            data,
+            timeout=HTTP_TIMEOUT,
+        )
+    except urllib.error.HTTPError as e:
+        body = e.read()[:200].decode("utf-8", "replace")
+        raise RuntimeError(f"HTTP {e.code}: {body}") from None
 
 
 def main():
+    log("시작")
     state = load_state()
     first_run = state is None
     state = state or {"ids": [], "titles": []}
@@ -101,54 +129,82 @@ def main():
     ids_set = set(ids)
     titles = list(state["titles"])
 
-    # 1) 키워드별 수집 (같은 기사는 키워드만 합침)
+    # 1) 키워드별 수집 (병렬)
     collected = {}
-    for kw in KEYWORDS:
-        try:
-            for art in fetch(kw):
-                if art["id"] in ids_set:
-                    continue
-                if any(x in art["title"] for x in EXCLUDE):
-                    ids_set.add(art["id"])
-                    ids.append(art["id"])
-                    continue
-                if art["id"] in collected:
-                    collected[art["id"]]["kws"].append(kw)
-                else:
-                    art["kws"] = [kw]
-                    collected[art["id"]] = art
-        except Exception as e:
-            print(f"fetch 실패 {kw}: {e}")
-        time.sleep(0.3)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(safe_fetch, KEYWORDS))
+    fails = 0
+    for kw, arts, err in results:
+        if err:
+            fails += 1
+            log(f"fetch 실패 {kw}: {err}")
+            continue
+        for art in arts:
+            if art["id"] in ids_set:
+                continue
+            if any(x in art["title"] for x in EXCLUDE):
+                ids_set.add(art["id"])
+                ids.append(art["id"])
+                continue
+            if art["id"] in collected:
+                collected[art["id"]]["kws"].append(kw)
+            else:
+                art["kws"] = [kw]
+                collected[art["id"]] = art
+    log(f"수집 완료: 키워드 {len(KEYWORDS)}개 중 실패 {fails}, 신규 기사 {len(collected)}건")
 
     # 2) 제목 유사도로 중복 제거
-    accepted = []
+    accepted = []  # (art, normalized_title)
+    pending = []
     for art in collected.values():
-        ids_set.add(art["id"])
-        ids.append(art["id"])
         n = norm(art["title"])
-        if is_duplicate(n, titles):
+        if is_duplicate(n, titles + pending):
+            ids_set.add(art["id"])
+            ids.append(art["id"])
             continue
-        titles.append(n)
-        accepted.append(art)
+        pending.append(n)
+        accepted.append((art, n))
+    log(f"중복 제거 후 전송 대상 {len(accepted)}건 (첫 실행={first_run})")
 
-    # 3) 전송 (첫 실행은 저장만)
-    if not first_run:
-        for art in accepted[:MAX_SEND]:
-            src = f"\n({art['source']})" if art["source"] else ""
-            text = f"🔔 [{', '.join(art['kws'])}]\n{art['title']}{src}\n{art['link']}"
-            try:
-                send(text)
-            except Exception as e:
-                print(f"전송 실패: {e}")
+    # 3) 전송 (성공한 것만 '본 기사'로 기록)
+    sent = 0
+    consecutive_fail = 0
+    skipped = 0
+    for art, n in accepted:
+        if first_run:
+            ids.append(art["id"])
+            titles.append(n)
+            continue
+        if sent >= MAX_SEND or time.time() - START > TIME_BUDGET:
+            skipped += 1
+            if sent >= MAX_SEND:  # 너무 많으면 건너뛴 것은 본 것으로 처리
+                ids.append(art["id"])
+                titles.append(n)
+            continue
+        if consecutive_fail >= MAX_FAILS:
+            log("전송이 연속 실패해서 중단합니다")
+            break
+        src = f"\n({art['source']})" if art["source"] else ""
+        text = f"🔔 [{', '.join(art['kws'])}]\n{art['title']}{src}\n{art['link']}"
+        try:
+            send(text)
+            sent += 1
+            consecutive_fail = 0
+            ids.append(art["id"])
+            titles.append(n)
+            log(f"전송 성공 {sent}: {art['title'][:30]}")
             time.sleep(1)
-        if len(accepted) > MAX_SEND:
-            try:
-                send(f"외 {len(accepted) - MAX_SEND}건은 생략했어요.")
-            except Exception as e:
-                print(f"전송 실패: {e}")
+        except Exception as e:
+            consecutive_fail += 1
+            log(f"전송 실패: {e}")
 
-    print(f"신규 {len(collected)}건 중 전송 대상 {len(accepted)}건")
+    if skipped and not first_run:
+        try:
+            send(f"외 {skipped}건은 생략했어요.")
+        except Exception as e:
+            log(f"전송 실패: {e}")
+
+    log(f"끝: 전송 {sent}건")
 
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(
