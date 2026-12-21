@@ -42,8 +42,40 @@ CHAT_ID = "".join(os.environ["TELEGRAM_CHAT_ID"].split())
 STATE_FILE = "seen.json"
 
 
+LOG_FILE = "last_run.log"
+
+
 def log(*a):
-    print(f"[{time.time() - START:5.1f}s]", *a, flush=True)
+    line = f"[{time.time() - START:5.1f}s] " + " ".join(str(x) for x in a)
+    print(line, flush=True)
+    try:
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(line + "\n")
+    except OSError:
+        pass
+
+
+def check_bot():
+    """토큰과 chat_id가 정상인지 진단해서 로그에 남긴다 (값 자체는 기록하지 않음)."""
+    raw_t = os.environ["TELEGRAM_BOT_TOKEN"]
+    raw_c = os.environ["TELEGRAM_CHAT_ID"]
+    log(
+        "토큰 원본 길이", len(raw_t), "→ 정리 후", len(TOKEN),
+        "| 형식 OK" if re.fullmatch(r"\d+:[A-Za-z0-9_-]+", TOKEN) else "| 형식 이상",
+    )
+    log(
+        "chat_id 원본 길이", len(raw_c), "→ 정리 후", len(CHAT_ID),
+        "| 형식 OK" if re.fullmatch(r"-?\d+", CHAT_ID) else "| 형식 이상",
+    )
+    try:
+        with urllib.request.urlopen(
+            f"https://api.telegram.org/bot{TOKEN}/getMe", timeout=HTTP_TIMEOUT
+        ) as r:
+            log("getMe 결과: HTTP", r.status, "(토큰 정상)")
+    except urllib.error.HTTPError as e:
+        log("getMe 결과: HTTP", e.code, e.read()[:120].decode("utf-8", "replace"))
+    except Exception as e:
+        log("getMe 오류:", e)
 
 
 def load_state():
@@ -121,7 +153,12 @@ def send(text):
 
 
 def main():
+    try:
+        os.remove(LOG_FILE)
+    except OSError:
+        pass
     log("시작")
+    check_bot()
     state = load_state()
     first_run = state is None
     state = state or {"ids": [], "titles": []}
