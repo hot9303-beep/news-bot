@@ -1,0 +1,11 @@
+[  0.0s] 시작
+[  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
+[  0.0s] chat_id 원본 길이 9 → 정리 후 9 | 형식 OK
+[  0.4s] getMe 결과: HTTP 200 (토큰 정상)
+[  2.1s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 336건
+[  2.5s] 중복 제거 후 전송 대상 333건 (첫 실행=False)
+[  3.3s] 전송 실패: HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+[  4.2s] 전송 실패: HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+[  5.1s] 전송 실패: HTTP 400: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+[  5.1s] 전송이 연속 실패해서 중단합니다
+[  5.1s] 끝: 전송 0건
