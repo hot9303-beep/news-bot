@@ -2,8 +2,24 @@
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
 [  0.4s] getMe 결과: HTTP 200 (토큰 정상)
-[  1.8s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 5건
-[  1.8s] 중복 제거 후 전송 대상 2건 (첫 실행=False)
-[  2.6s] 전송 성공 1: “이겨야 재밌는 겁니다”… 황성빈·나성범, ‘1박 2일
-[  4.2s] 전송 성공 2: 무료급식·경로당은 옛말…‘신노년층’ 등장에 37년 만에
-[  5.2s] 끝: 전송 2건
+[  1.9s] fetch 실패 북항: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 돔구장: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 부산진구: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데쇼핑: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데백화점: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데렌탈: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데이노베이트: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데컬처웍스: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데시네마: HTTP Error 429: Too Many Requests
+[  1.9s] fetch 실패 롯데헬스케어: HTTP Error 429: Too Many Requests
+[  1.9s] 수집 완료: 키워드 47개 중 실패 11, 신규 기사 9건
+[  2.0s] 중복 제거 후 전송 대상 7건 (첫 실행=False)
+[  2.5s] 전송 성공 1: 롯데웰푸드 노사, 안전·근무환경 현안 상설 협의한다
+[  4.2s] 전송 성공 2: [기자수첩] 북항 돔 아레나, 유치가 끝은 아니다
+[  5.7s] 전송 성공 3: 주말 기온 뚝...추위 앞에 걱정 많은 이웃들
+[  7.3s] 전송 성공 4: 부산 예술인 4팀, 뉴욕서 북미 진출 타진
+[  8.9s] 전송 성공 5: 이삭토스트만 대박 난 줄 알았더니…‘이순채’에 뜻밖의 
+[ 10.5s] 전송 성공 6: 새해 해돋이, 돈 아끼고 싶다면 차박이 답입니다 > 뉴
+[ 12.1s] 전송 성공 7: 서태지, 12년 공백 직접 설명…"부모님 돌보는 중, 
+[ 13.1s] 끝: 전송 7건
