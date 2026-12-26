@@ -2,24 +2,16 @@
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
 [  0.3s] getMe 결과: HTTP 200 (토큰 정상)
-[  2.0s] fetch 실패 롯데: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데지주: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 북항: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 전재수: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데케미칼: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데쇼핑: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데백화점: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데슈퍼: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데온: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데물산: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데렌탈: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데손해보험: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데캐피탈: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데바이오로직스: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데시네마: HTTP Error 429: Too Many Requests
-[  2.0s] fetch 실패 롯데헬스케어: HTTP Error 429: Too Many Requests
-[  2.0s] 수집 완료: 키워드 47개 중 실패 16, 신규 기사 3건
-[  2.0s] 중복 제거 후 전송 대상 2건 (첫 실행=False)
-[  2.5s] 전송 성공 1: "산타가 서울에 나타났다"…NORAD가 공개한 크리스마
-[  4.0s] 전송 성공 2: ‘2026 MBC 방송연예대상’ 29일 개막…전현무·장
-[  5.0s] 끝: 전송 2건
+[  1.7s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 12건
+[  1.8s] 중복 제거 후 전송 대상 10건 (첫 실행=False)
+[  2.4s] 전송 성공 1: 명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 
+[  3.9s] 전송 성공 2: 해양수산 7개 기관 부산행...어디에 둥지?
+[  5.5s] 전송 성공 3: 부산도시철도 '개인정보 유출'
+[  7.4s] 전송 성공 4: 파주시·농민단체·조공법인, 2026년 벼 수매가 2천 
+[  9.0s] 전송 성공 5: 신호등 부서지고 가로수 쓰러지고…부산 강풍·한파 피해 
+[ 10.5s] 전송 성공 6: 횡성군 원이화 친목회, 횡성읍 맛집 동북 양꼬치 식당 
+[ 12.1s] 전송 성공 7: 울산시 보건환경연구원, ‘2025년 대기질 평가보고서’
+[ 13.6s] 전송 성공 8: (기고) 김어준 시대의 종말, 정체성 대신 실체가 드러
+[ 15.2s] 전송 성공 9: 계약금 5% ‘산곡역 자이힐스테이트&하늘채’ 줍줍 분양
+[ 16.7s] 전송 성공 10: M3 신차 견적내기
+[ 17.7s] 끝: 전송 10건
