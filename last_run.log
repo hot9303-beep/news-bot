@@ -1,13 +1,21 @@
 [  0.0s] 시작
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.6s] getMe 결과: HTTP 200 (토큰 정상)
-[  1.7s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 7건
-[  1.7s] 중복 제거 후 전송 대상 6건 (첫 실행=False)
-[  2.5s] 전송 성공 1: [Pocus 서울 전시 해설] 롯데뮤지엄 《사랑을 담아
-[  4.2s] 전송 성공 2: "고무 씹던 조선 놈?" 83엔 쥔 단벌 신사…껌 한 
-[  6.5s] 전송 성공 3: [오늘의 주요일정] 부산·경남(28일, 월)
-[  8.2s] 전송 성공 4: (신년사) 김선옥 시흥시의회 의장
-[  9.9s] 전송 성공 5: 반포·방배·흑석·노량진…내년 서울 핵심지 분양 잇따라
-[ 11.6s] 전송 성공 6: 봉고 3 렌트/리스 가격비교
-[ 12.6s] 끝: 전송 6건
+[  0.5s] getMe 결과: HTTP 200 (토큰 정상)
+[  2.1s] fetch 실패 롯데지주: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 신동빈: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데자이언츠: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데마트: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데슈퍼: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데온: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데월드: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데알미늄: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데액셀러레이터: HTTP Error 429: Too Many Requests
+[  2.1s] 수집 완료: 키워드 47개 중 실패 10, 신규 기사 6건
+[  2.1s] 중복 제거 후 전송 대상 4건 (첫 실행=False)
+[  2.9s] 전송 성공 1: 롯데백화점 상인점, ‘원어거스트’ 팝업스토어 선보여
+[  4.5s] 전송 성공 2: [국민의 기업] 출자금 500억 확보 … 동남권투자공사
+[  6.2s] 전송 성공 3: 아산 지중해마을, 문화관광형 상권 도약 기반 마련… 1
+[  7.8s] 전송 성공 4: 백화점 3사, 오늘부터 설 선물 사전예약
+[  8.8s] 끝: 전송 4건
