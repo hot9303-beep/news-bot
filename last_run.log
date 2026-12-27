@@ -2,12 +2,21 @@
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
 [  0.4s] getMe 결과: HTTP 200 (토큰 정상)
-[  1.6s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 6건
-[  1.6s] 중복 제거 후 전송 대상 6건 (첫 실행=False)
-[  2.2s] 전송 성공 1: 한남디자인팩토리, 에어로케이·롯데월드·수자원공사 등 협
-[  3.8s] 전송 성공 2: [사진]손시헌,'내 수비 어땠어?'
-[  5.4s] 전송 성공 3: [뉴스9 대구·경북 오프닝]
-[  7.0s] 전송 성공 4: [AI와 함께 쓴 날씨 이야기] 적설량, 바다와 지형이
-[  8.6s] 전송 성공 5: 워크숍: iPhone으로 더 매력적인 사진 찍기
-[ 10.1s] 전송 성공 6: [송년기획] 2026 올해의 인물
-[ 11.1s] 끝: 전송 6건
+[  2.1s] fetch 실패 롯데: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 부산진구: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데케미칼: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데웰푸드: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데면세점: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데카드: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데캐피탈: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데이노베이트: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데바이오로직스: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 429: Too Many Requests
+[  2.1s] fetch 실패 롯데아울렛: HTTP Error 429: Too Many Requests
+[  2.1s] 수집 완료: 키워드 47개 중 실패 11, 신규 기사 4건
+[  2.1s] 중복 제거 후 전송 대상 4건 (첫 실행=False)
+[  2.6s] 전송 성공 1: [LG 트윈스 문성주] 경북고 출신 10라운드 97순위
+[  4.2s] 전송 성공 2: [기자수첩] 울진군 지방의회의 신성한 예산심의권 짓밟은
+[  5.6s] 전송 성공 3: 일본서 야구 용어 순화 움직임…"언어가 지배당하면 정신
+[  7.3s] 전송 성공 4: [이슈] 미군 쿠바 인근에 집결중
+[  8.3s] 끝: 전송 4건
