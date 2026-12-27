@@ -1,21 +1,38 @@
 [  0.0s] 시작
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.5s] getMe 결과: HTTP 200 (토큰 정상)
-[  2.1s] fetch 실패 롯데지주: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 신동빈: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데자이언츠: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데마트: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데슈퍼: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데온: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데월드: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데알미늄: HTTP Error 429: Too Many Requests
-[  2.1s] fetch 실패 롯데액셀러레이터: HTTP Error 429: Too Many Requests
-[  2.1s] 수집 완료: 키워드 47개 중 실패 10, 신규 기사 6건
-[  2.1s] 중복 제거 후 전송 대상 4건 (첫 실행=False)
-[  2.9s] 전송 성공 1: 롯데백화점 상인점, ‘원어거스트’ 팝업스토어 선보여
-[  4.5s] 전송 성공 2: [국민의 기업] 출자금 500억 확보 … 동남권투자공사
-[  6.2s] 전송 성공 3: 아산 지중해마을, 문화관광형 상권 도약 기반 마련… 1
-[  7.8s] 전송 성공 4: 백화점 3사, 오늘부터 설 선물 사전예약
-[  8.8s] 끝: 전송 4건
+[  0.4s] getMe 결과: HTTP 200 (토큰 정상)
+[  2.5s] fetch 실패 북항: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 북항 재개발: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 부산시: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 부산진구: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데백화점: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데온: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데면세점: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데호텔: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 호텔롯데: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데월드: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데렌탈: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데손해보험: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데바이오로직스: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데리아: HTTP Error 429: Too Many Requests
+[  2.5s] fetch 실패 롯데헬스케어: HTTP Error 429: Too Many Requests
+[  2.5s] 수집 완료: 키워드 47개 중 실패 16, 신규 기사 16건
+[  2.6s] 중복 제거 후 전송 대상 15건 (첫 실행=False)
+[  3.2s] 전송 성공 1: 아시아 최초 “플라스틱 50% 감축” 약속한 대형마트…
+[  4.7s] 전송 성공 2: 롯데, ERA 4.96 외국인 투수 연봉 인상 재계약 
+[  6.3s] 전송 성공 3: 젊은 오너일가 승진 러시… M&A·증설·신사업 ‘성적표
+[  7.8s] 전송 성공 4: '탈꼴찌 프로젝트' 55억원 김호령에 '2용타'까지 꺼
+[  9.4s] 전송 성공 5: [신년인터뷰]강무길 부산시의회 의장 "시민 체감하는 '
+[ 10.9s] 전송 성공 6: [신년인터뷰]전재수 부산시장 "새해 시민 성과 보답…일
+[ 12.5s] 전송 성공 7: [2026 유통·바이오 결산 Top10] ‘구멍 뚫린’
+[ 14.0s] 전송 성공 8: CJ올리브영, '해리포터'와 만난다…신년 맞춤 큐레이션
+[ 15.5s] 전송 성공 9: 아산맑은배, 베트남 시장 공략… 현지 소비자 입맛 사로
+[ 17.1s] 전송 성공 10: 이상고온 끝나고 찾아온 한파…뒤늦게 살아나는 유통업계 
+[ 18.7s] 전송 성공 11: [비즈톡톡] 사람 대체한 ‘AI 쇼호스트’ 홈쇼핑에 속
+[ 20.2s] 전송 성공 12: [오늘 부동산] 부동산 34억 있어야 상위 1%…중산층
+[ 21.8s] 전송 성공 13: 김재관 KB국민카드 대표, 부실자산 정리로 실적 반등…
+[ 23.3s] 전송 성공 14: 김문석 교보SBI저축은행 대표, 중금리대출 확대·이자율
+[ 24.9s] 전송 성공 15: 롯데리아 탈의실 불법촬영 혐의...직원들은 카메라 발견
+[ 25.9s] 끝: 전송 15건
