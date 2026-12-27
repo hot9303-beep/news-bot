@@ -1,54 +1,38 @@
 [  0.0s] 시작
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.4s] getMe 결과: HTTP 200 (토큰 정상)
-[ 42.5s] fetch 실패 롯데: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데지주: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 신동빈: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 부산롯데타워: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데자이언츠: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 북항: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 북항재개발: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 북항 재개발: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 부산시: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 돔구장: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 부산진구: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 전재수: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데케미칼: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데웰푸드: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데칠성음료: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데쇼핑: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데백화점: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데마트: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데슈퍼: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데하이마트: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데온: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데홈쇼핑: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데면세점: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데호텔: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 호텔롯데: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데월드: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데건설: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데물산: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데렌탈: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데카드: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데손해보험: HTTP Error 429: Too Many Requests
-[ 42.5s] fetch 실패 롯데캐피탈: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데정보통신: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데이노베이트: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데글로벌로지스: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데바이오로직스: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데GRS: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데리아: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데컬처웍스: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데시네마: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데아울렛: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데리츠: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데헬스케어: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데자산개발: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데알미늄: HTTP Error 503: Service Unavailable
-[ 42.5s] fetch 실패 롯데액셀러레이터: HTTP Error 503: Service Unavailable
-[ 42.5s] 수집 완료: 키워드 47개 중 실패 47, 신규 기사 0건
-[ 42.5s] 중복 제거 후 전송 대상 0건 (첫 실행=False)
-[ 42.5s] 끝: 전송 0건
+[  0.5s] getMe 결과: HTTP 200 (토큰 정상)
+[  1.7s] fetch 실패 롯데렌탈: HTTP Error 429: Too Many Requests
+[  1.7s] 수집 완료: 키워드 47개 중 실패 1, 신규 기사 65건
+[  2.1s] 중복 제거 후 전송 대상 52건 (첫 실행=False)
+[  2.7s] 전송 성공 1: [2026 재계결산⑥] 롯데, 사업재편으로 '숨통'…본
+[  4.4s] 전송 성공 2: 지휘봉은 받았지만…롯데 신유열의 높아진 승계 허들 [재
+[  6.1s] 전송 성공 3: 롯데프리미엄아울렛 김해점, 새해맞이 ‘럭키7 페스타’
+[  7.7s] 전송 성공 4: 롯데, '뉴욕 팰리스' 부지 4.9억달러에 매입…11년
+[  9.4s] 전송 성공 5: '환갑' 맞는 롯데, 잠실·명동서 새해맞이 카운트다운 
+[ 11.0s] 전송 성공 6: 롯데월드타워, 31일 밤 2만8000발 불꽃으로 202
+[ 12.6s] 전송 성공 7: 잠실에 불꽃 2만8000발…롯데, 31일 새해 카운트다
+[ 14.3s] 전송 성공 8: 코리아그랜드세일 이동형 팝업, 롯데百 부산본점 앞서 운
+[ 16.0s] 전송 성공 9: 롯데호텔, 베딩 브랜드 ‘해온’ 프리미엄 차렵이불 선봬
+[ 17.6s] 전송 성공 10: [뉴스워커_롯데호텔앤리조트] ‘해온 100수 차렵이불’
+[ 19.3s] 전송 성공 11: 지주사 비용은 늘고, 직원들은 '희망퇴직'...자본 헐
+[ 20.9s] 전송 성공 12: 폭설·한파에 유통업계 ‘겨울 특수’…난방가전·패딩 수요
+[ 22.5s] 전송 성공 13: 류승룡·박해준의 현실 형제 케미부터 송아지 장수까지…‘
+[ 24.2s] 전송 성공 14: 영화 한 편만 40번 관람…롯데시네마, ‘2026 연말
+[ 25.9s] 전송 성공 15: ‘2만8000발 불꽃’ 롯데월드타워 ‘더 카운트다운’으
+[ 27.5s] 전송 성공 16: 롯데관광개발 오너 일가 승계 과정에 등장한 나인앤컴퍼니
+[ 29.1s] 전송 성공 17: 한강 위에서 만난 미래 주거…롯데건설 'S70 성수 르
+[ 30.8s] 전송 성공 18: 부산시, 청년성장·청년도전지원사업 3년 연속 '최우수'
+[ 32.4s] 전송 성공 19: 부산시, 두번째 입안요청제 '만덕3 재개발' 정비계획 
+[ 34.1s] 전송 성공 20: 부산시 만덕3 재개발 기본방향 수립 용역 착수
+[ 35.7s] 전송 성공 21: 부산시, 주민참여 입안요청제 확산…만덕3 재개발 밑그림
+[ 37.4s] 전송 성공 22: 부산 환경미화원 임금 15억 9,946만 원 덜 지급…
+[ 39.1s] 전송 성공 23: 부산 관광버스 777번 신설…태종대서 해운대까지 한 번
+[ 40.7s] 전송 성공 24: 부산 태종대∼신해운대역 관광시내버스 신설…내년 6월부터
+[ 42.4s] 전송 성공 25: 부산 3개 구 환경미화원 노무비 3년간 15억원 적게 
+[ 44.0s] 전송 성공 26: 책 읽고 나만의 팝업북까지…시흥시, 겨울 독서교실 마련
+[ 45.7s] 전송 성공 27: 전재수, ‘K-산타’ 코이카 부산행 환영
+[ 47.3s] 전송 성공 28: [되돌아보는 2026년] 6.3지방선거, 부산 정치지형
+[ 49.0s] 전송 성공 29: [비즈 인사이트] 삼양식품 판관비 30.9% 늘 때 빙
+[ 50.6s] 전송 성공 30: 국제 곡물값 내리고 축산물값 오르고…사료·식품주 투자전
+[ 52.3s] 끝: 전송 30건
