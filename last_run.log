@@ -1,54 +1,38 @@
 [  0.0s] 시작
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.6s] getMe 결과: HTTP 200 (토큰 정상)
-[ 50.6s] fetch 실패 롯데: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데지주: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 신동빈: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 부산롯데타워: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데자이언츠: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 북항: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 북항재개발: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 북항 재개발: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 부산시: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 돔구장: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 부산진구: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 전재수: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데케미칼: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데웰푸드: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데칠성음료: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데쇼핑: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데백화점: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데마트: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데슈퍼: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데하이마트: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데온: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데홈쇼핑: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데면세점: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데호텔: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 호텔롯데: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데월드: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데건설: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데물산: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데렌탈: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데카드: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데손해보험: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데캐피탈: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데정보통신: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데이노베이트: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데글로벌로지스: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데바이오로직스: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데에너지머티리얼즈: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데GRS: HTTP Error 429: Too Many Requests
-[ 50.6s] fetch 실패 롯데리아: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데컬처웍스: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데시네마: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데아울렛: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데리츠: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데헬스케어: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데자산개발: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데알미늄: HTTP Error 503: Service Unavailable
-[ 50.6s] fetch 실패 롯데액셀러레이터: HTTP Error 503: Service Unavailable
-[ 50.6s] 수집 완료: 키워드 47개 중 실패 47, 신규 기사 0건
-[ 50.6s] 중복 제거 후 전송 대상 0건 (첫 실행=False)
-[ 50.6s] 끝: 전송 0건
+[  0.3s] getMe 결과: HTTP 200 (토큰 정상)
+[  1.7s] fetch 실패 돔구장: HTTP Error 429: Too Many Requests
+[  1.7s] 수집 완료: 키워드 47개 중 실패 1, 신규 기사 175건
+[  2.6s] 중복 제거 후 전송 대상 133건 (첫 실행=False)
+[  3.1s] 전송 성공 1: 롯데마트, '끝전' 모아 이웃에 온정…난방용품 등 지원
+[  4.6s] 전송 성공 2: 롯데마트, 설 선물 사전 예약 …‘5만 원’ 미만 품목
+[  6.1s] 전송 성공 3: 한화갤러리아, 롯데백화점 부산점에 문 연 '제임스펄스'
+[  7.6s] 전송 성공 4: 적자 늪 롯데케미칼, 자사주 매입 3000억→1000억
+[  9.2s] 전송 성공 5: 롯데백화점, 겨울 아우터 중심 '신년 정기 세일'
+[ 10.7s] 전송 성공 6: 불꽃쇼·미디어아트·DJ 공연… 정미년 새해 카운트다운 
+[ 12.2s] 전송 성공 7: 산불 확산 막은 롯데택배 기사들…고성군청 표창 수상
+[ 13.7s] 전송 성공 8: 롯데칠성음료, 칠성사이다 제품군 확대…친환경 경영 강화
+[ 15.2s] 전송 성공 9: [유통가 오늘] 롯데마트ㆍW컨셉ㆍ홈앤쇼핑ㆍLG생활건강
+[ 16.7s] 전송 성공 10: [위기의 롯데칠성음료①] 크러시 실패 이정도였나…맥주 
+[ 18.2s] 전송 성공 11: 증권사, 롯데쇼핑 목표주가 하향인데 투자의견은 매수..
+[ 19.7s] 전송 성공 12: 롯데케미칼 주주환원 후퇴…자사주 매입 계획 3분의 1로
+[ 21.2s] 전송 성공 13: 롯데케미칼, 자사주 매입 3분의 1로 축소…업황 부진에
+[ 22.6s] 전송 성공 14: [롯데 2026 성적표①] 신동빈 롯데케미칼 빚 1조6
+[ 24.1s] 전송 성공 15: [2026 CEO 성적표④] 백화점은 살아났지만…롯데·
+[ 25.7s] 전송 성공 16: 2026년 마지막 밤을 팝니다…유통가 '카운트다운' 쟁
+[ 27.2s] 전송 성공 17: 초록병 벗고 과당 뺀 '새로', 4년 만에 13억병 팔
+[ 28.7s] 전송 성공 18: 롯데백화점 대전점, 설 선물 사전 예약 판매… 최대 5
+[ 30.2s] 전송 성공 19: 가업 벗어난 오너 3세들…신유열 '도전'·신상열 '실험
+[ 31.7s] 전송 성공 20: 미케네, 롯데백화점 잠실점 연말 팝업 성황리 종료…오프
+[ 33.1s] 전송 성공 21: 보신각부터 롯데타워까지…새해맞이 서울 곳곳 교통통제
+[ 34.7s] 전송 성공 22: [유통레이더] 신세계백화점, 롯데백화점, 현대백화점, 
+[ 36.1s] 전송 성공 23: 유통업계, 새해 할인전…백화점 최대 70%·대형마트 한
+[ 37.6s] 전송 성공 24: 대형마트, 새해 첫 대규모 할인전 돌입…장바구니 물가 
+[ 39.1s] 전송 성공 25: 배달 중 치솟는 불길에 '깜짝'...대형 산불 막은 택
+[ 40.7s] 전송 성공 26: 롯데 팬들 날벼락? "5만석 초대형 돔구장, KBO 구
+[ 42.1s] 전송 성공 27: 롯데렌터카 T car, 올해 중고차 판매 분석…그랜저 
+[ 43.7s] 전송 성공 28: 새해 쇼핑 욕망 정조준...백화점 3色 전략
+[ 45.2s] 전송 성공 29: [2026 산업 결산 ④] 재계 '영 리더' 전면 배치
+[ 46.7s] 전송 성공 30: [데스크칼럼] 김민석 가점 받아서 어따 써?
+[ 49.4s] 끝: 전송 30건
