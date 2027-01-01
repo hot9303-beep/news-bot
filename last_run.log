@@ -1,14 +1,23 @@
-[  0.1s] 시작
-[  0.1s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
-[  0.1s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.7s] getMe 결과: HTTP 200 (토큰 정상)
-[  2.3s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 8건
-[  2.3s] 중복 제거 후 전송 대상 7건 (첫 실행=False)
-[  2.9s] 전송 성공 1: 롯데웰푸드의 빼빼로, 빈츠, 빠다코코낫, 마가렛트 등 
-[  4.6s] 전송 성공 2: 롯데, 양쪽에서 이런 대박 터진다? "한·일 롯데, 2
-[  6.2s] 전송 성공 3: 부산 북항·인천문학경기장, 돔구장 건립 후보지 선정…규
-[  8.0s] 전송 성공 4: 있지 유나의 ‘행복의 조각들’…손엔 아이스크림
-[  9.6s] 전송 성공 5: [내일날씨] 새해 첫 토요일에도 강추위⋯전국 곳곳 눈비
-[ 11.2s] 전송 성공 6: 캐스퍼 렌트/리스 가격비교
-[ 12.9s] 전송 성공 7: [2026 ESG 자원순환 어워즈-민간] 롯데컬처웍스,
-[ 13.9s] 끝: 전송 7건
+[  0.0s] 시작
+[  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
+[  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
+[  0.4s] getMe 결과: HTTP 200 (토큰 정상)
+[  2.2s] fetch 실패 롯데: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데지주: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데자이언츠: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 북항재개발: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 돔구장: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 부산진구: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데슈퍼: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데호텔: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데월드: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데건설: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데헬스케어: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데자산개발: HTTP Error 429: Too Many Requests
+[  2.2s] fetch 실패 롯데액셀러레이터: HTTP Error 429: Too Many Requests
+[  2.2s] 수집 완료: 키워드 47개 중 실패 13, 신규 기사 3건
+[  2.2s] 중복 제거 후 전송 대상 3건 (첫 실행=False)
+[  2.9s] 전송 성공 1: 그랑 콜레오스 렌트/리스 가격비교
+[  4.6s] 전송 성공 2: 롯데이노베이트, 산업 특화 AI 번역 플랫폼 선봬…Sa
+[  6.2s] 전송 성공 3: 롯데바이오로직스 송도 바이오 캠퍼스 제1공장 전경.
+[  7.2s] 끝: 전송 3건
