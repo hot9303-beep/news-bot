@@ -1,20 +1,31 @@
 [  0.0s] 시작
 [  0.0s] 토큰 원본 길이 46 → 정리 후 46 | 형식 OK
 [  0.0s] chat_id 원본 길이 10 → 정리 후 10 | 형식 OK
-[  0.4s] getMe 결과: HTTP 200 (토큰 정상)
-[  1.9s] 수집 완료: 키워드 47개 중 실패 0, 신규 기사 16건
-[  2.0s] 중복 제거 후 전송 대상 13건 (첫 실행=False)
-[  2.6s] 전송 성공 1: 롯데, 2026 다양성 포럼 개최…“다양성을 성과 창출
-[  4.2s] 전송 성공 2: ‘6개월 침묵’ 덱스, 크리스마스이브 기습 복귀…은퇴설
-[  5.8s] 전송 성공 3: 소비자가 만드는 신문
-[  7.4s] 전송 성공 4: 백화점 팝업 흥행 몰이…잠실·강남 800건 운영
-[  9.0s] 전송 성공 5: 목포해경, 풍랑경보 뚫고 가거도 응급환자 새해 첫날 육
-[ 10.7s] 전송 성공 6: 또 광장시장...이번엔 ‘쓰레기 얼음’ 재사용?
-[ 12.4s] 전송 성공 7: 허성범 "교수님이 방송 활동 장려…궤도가 만든 선례 덕
-[ 13.9s] 전송 성공 8: 태연, 서울 콘서트 3회 전석 매진…신동엽도 '표 못 
-[ 26.8s] 전송 실패: <urlopen error [Errno 104] Connection reset by peer>
-[ 27.4s] 전송 성공 9: 장동혁 "교복행진 학생들, 보리싹처럼 밟을수록 강해질 
-[ 29.0s] 전송 성공 10: '현대家 며느리' 노현정, KBS 나온다⋯은퇴 20년 
-[ 30.7s] 전송 성공 11: “실속형·프리미엄 입맛대로”…유통업계 ‘설 선물세트’ 
-[ 32.2s] 전송 성공 12: [하우징타임즈 TV]목동7단지 재건축, 시공자 현설에 
-[ 33.2s] 끝: 전송 12건
+[  0.5s] getMe 결과: HTTP 200 (토큰 정상)
+[  2.0s] fetch 실패 북항재개발: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데케미칼: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데웰푸드: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데칠성음료: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데마트: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데하이마트: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데온: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데면세점: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데물산: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데카드: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데정보통신: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데이노베이트: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데글로벌로지스: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데컬처웍스: HTTP Error 429: Too Many Requests
+[  2.0s] fetch 실패 롯데아울렛: HTTP Error 429: Too Many Requests
+[  2.0s] 수집 완료: 키워드 47개 중 실패 15, 신규 기사 9건
+[  2.1s] 중복 제거 후 전송 대상 9건 (첫 실행=False)
+[  2.8s] 전송 성공 1: 피지컬 AI 얼라이언스 총회 및 성과보고회가 21일 서
+[  4.5s] 전송 성공 2: 부산 북항 돔구장, 2034년에 정말 지어질까? 지어지
+[  6.2s] 전송 성공 3: (영상) 노무현 앞에 섰던 이정만 검사…이번엔 천안 정
+[  7.8s] 전송 성공 4: 문세윤, 신기루 협찬 290mm 구두 공개…붐 "카누 
+[  9.5s] 전송 성공 5: MC몽, 2일 비연예인 연인과 비공개 결혼… 파혼설 딛
+[ 11.2s] 전송 성공 6: 위스키 수입량 17.7% 감소…고가·한정판 소비는 확대
+[ 12.9s] 전송 성공 7: 형지엘리트, 5년째 이어온 김장 나눔...적십자 ‘회원
+[ 14.5s] 전송 성공 8: [인사] 산림청 인사발령
+[ 16.3s] 전송 성공 9: 농어촌공사 경남본부, “지역민과 상생… 사회적 책임 다
+[ 17.3s] 끝: 전송 9건
